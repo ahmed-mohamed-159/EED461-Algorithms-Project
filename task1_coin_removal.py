@@ -25,7 +25,6 @@ def removeCoins(n, coins):
     assert start == n
     return True, order
 
-
 CASES = [(5,'HTHTH'),(4,'HTHT'),(4,'TTTH')]
 
 
