@@ -22,7 +22,6 @@ def tileDominoes(n, missing1, missing2):
 
 CASES = [(2,(0,0),(0,1)),(3,(0,0),(0,1)),(4,(0,0),(3,2))]
 
-
 def verify(args, out):
     n=args[0]
     ok,ds=out; assert ok==(n%2==0)
