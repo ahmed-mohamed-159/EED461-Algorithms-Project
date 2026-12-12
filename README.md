@@ -2,26 +2,31 @@
 
 Ain Shams University, 2026/2027
 
-Python implementations of the eight project tasks using the assigned algorithmic techniques.
+Each Python file contains one algorithm and three test cases. No external packages are required.
 
-## Files
+## Tasks
 
-- `algorithms.py`: Algorithm implementations.
-- `demo.py`: Runs three test cases per task and checks the results.
-- `test_inputs.json`: Test inputs (also included in the demo).
+| File | Technique |
+| --- | --- |
+| `task1_coin_removal.py` | Greedy |
+| `task2_domino_tiling.py` | Brute Force |
+| `task3_security_switches.py` | Decrease and Conquer |
+| `task4_point_coloring.py` | Iterative Improvement |
+| `task5_round_table.py` | Dynamic Programming |
+| `task6_killing_squares.py` | Dynamic Programming |
+| `task7_poisoned_wine.py` | Divide and Conquer |
+| `task8_tromino_tiling.py` | Divide and Conquer |
 
 ## Run
 
-Requires Python 3.10 or later. No additional packages are needed.
+Run any task directly with Python 3.10 or later, for example:
 
 ```bash
-python demo.py
-python demo.py 8
+python task1_coin_removal.py
+python task8_tromino_tiling.py
 ```
 
-The first command runs all tasks. The second runs Task 8 only.
-
-All position indices are zero-based. Tasks 5 and 6 use exponential dynamic programming and are intended for small inputs.
+Each script prints the inputs and outputs of its three cases and checks the results. Position indices are zero-based. Tasks 5 and 6 use exponential dynamic programming and are intended for small inputs.
 
 ## Reference
 
