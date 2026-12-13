@@ -51,3 +51,4 @@ if __name__ == '__main__':
         out = removeCoins(*args)
         verify(args, out)
         show(args, out)
+
